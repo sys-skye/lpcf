@@ -1,0 +1,2 @@
+python-rtmidi>=1.5   # talking to the Launchpad (identify / flash / restore)
+certifi              # HTTPS fallback for python.org builds on macOS
